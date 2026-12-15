@@ -15,7 +15,7 @@
 **Aluna:** Maria Paula Félix dos Santos Cunha
 
 - **GitHub:** [mpfelix12](https://github.com/mpfelix12)
-- **LinkedIn:** Adicionar link do perfil.
+- **LinkedIn:** [Maria Paula Félix dos Santos Cunha](https://www.linkedin.com/in/maria-paula-felix-984287436/)
 
 ### Frontend mobile no navegador
 
